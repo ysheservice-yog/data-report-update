@@ -1,6 +1,6 @@
 {
- "version": "2.9.0",
- "file": "app-2.9.0.asar",
- "sha256": "3aa8cf54dfcc9703d97b3baeb15482b972a29a630b4817127e3946a0ab347209",
- "notes": "Pivot table Excel 2007 jaisa, auto-update."
+ "version": "2.10.0",
+ "file": "app-2.10.0.asar",
+ "sha256": "7f0fa02d58839f493799f9127c0d0e57291df6a71d3f47ef64758c7746dbb70b",
+ "notes": "Naya: AI Agent button (Excel kaam AI se)."
 }
